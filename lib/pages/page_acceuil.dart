@@ -36,7 +36,7 @@ class _PageAcceuilState extends State<PageAcceuil> {
 
     // Appel de l’API pour récupérer les données
     // then() est utilisé car la méthode est asynchrone
-    apiServices.getData("https://jsonplaceholder.typicode.com").then((result) {
+    apiServices.getData("https://jsonplaceholder.typicode.com/users").then((result) {
 
       // Affichage du résultat dans la console pour le débogage
       print(jsonEncode(result));
